@@ -72,19 +72,6 @@ th, td {
    Padding: 6px;
 }
 
-<!-- Loads the 3D viewer from the web -->
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
-
-<!-- Your scene: drag to spin, scroll to zoom -->
-<model-viewer id="scene" src="media/model.glb"
-    alt="My 3D scene of the black box"
-    camera-controls autoplay shadow-intensity="0.6">
-</model-viewer>
-
-<!-- Pauses the animation, or plays it again -->
-<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
-    Play / Pause
-</button>
 
 /* Videos fit the page, like your images */
 video {
